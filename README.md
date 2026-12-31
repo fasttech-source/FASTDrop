@@ -1,13 +1,13 @@
 # FAST Drop
 
-Share files and chat with nearby devices over a local network.
+Share files and chat with nearby devices over a local network. Use version 3.1.0 on both devices to send and receive in the same session.
 
-## Download 3.0.12
+## Download 3.1.0
 
 | Device | Installer |
 | --- | --- |
-| Android 10 or later | [Download Android APK](https://github.com/fasttech-source/FASTDrop/releases/download/v3.0.12/FastDrop-3.0.12-Android.apk) |
-| Windows 10 or 11, x64 | [Download Windows setup](https://github.com/fasttech-source/FASTDrop/releases/download/v3.0.12/FastDrop-3.0.12-Windows-x64-Setup.exe) |
+| Android 10 or later | [Download Android APK](https://github.com/fasttech-source/FASTDrop/releases/download/v3.1.0/FastDrop-3.1.0-Android.apk) |
+| Windows 10 or 11, x64 | [Download Windows setup](https://github.com/fasttech-source/FASTDrop/releases/download/v3.1.0/FastDrop-3.1.0-Windows-x64-Setup.exe) |
 
 **Already using 3.0.6 or later?** Open FAST Drop and select the update banner. You can keep your current installation.
 
