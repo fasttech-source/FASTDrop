@@ -2,12 +2,12 @@
 
 Share files and chat with nearby devices over a local network. Use version 3.1.1 or later on both devices for pause, resume, restart and cancel controls during transfers.
 
-## Download 3.1.3
+## Download 3.1.4
 
 | Device | Installer |
 | --- | --- |
-| Android 10 or later | [Download Android APK](https://github.com/fasttech-source/FASTDrop/releases/download/v3.1.3/FastDrop-3.1.3-Android.apk) |
-| Windows 10 or 11, x64 | [Download Windows setup](https://github.com/fasttech-source/FASTDrop/releases/download/v3.1.3/FastDrop-3.1.3-Windows-x64-Setup.exe) |
+| Android 10 or later | [Download Android APK](https://github.com/fasttech-source/FASTDrop/releases/download/v3.1.4/FastDrop-3.1.4-Android.apk) |
+| Windows 10 or 11, x64 | [Download Windows setup](https://github.com/fasttech-source/FASTDrop/releases/download/v3.1.4/FastDrop-3.1.4-Windows-x64-Setup.exe) |
 
 **Already using 3.0.6 or later?** Open FAST Drop and select the update banner. You can keep your current installation.
 
